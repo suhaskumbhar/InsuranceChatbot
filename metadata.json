@@ -1,0 +1,6 @@
+{
+  "name": "ClaimLens",
+  "description": "AI RAG claims verification and policy assistant automating claim approvals, coverage checks, and customer support across 10 AXA insurance policy PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
